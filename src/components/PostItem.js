@@ -82,7 +82,7 @@ export default function PostItem({ post, refresh }) {
               placeholder="Write a reply..."
               style={{
                 width: '70%',
-                padding: '9px',
+                padding: '10px',
                 borderRadius: '5px',
                 border: '1px solid #333',
                 backgroundColor: '#9eb5cbff',
